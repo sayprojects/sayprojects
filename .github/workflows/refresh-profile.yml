@@ -1,0 +1,59 @@
+name: Refresh public projects
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public projects and statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, re
+          from pathlib import Path
+          owner = 'yebio-projects'
+          repos = []
+          page = 1
+          while True:
+              url = f'https://api.github.com/users/{owner}/repos?type=owner&per_page=100&page={page}'
+              req = urllib.request.Request(url, headers={'Authorization': 'Bearer '+os.environ['GH_TOKEN'], 'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  batch = json.load(response)
+              repos.extend(batch)
+              if len(batch) < 100:
+                  break
+              page += 1
+          repos = [r for r in repos if r['owner']['login'] == owner and r['visibility'] == 'public' and not r['private'] and not r['fork'] and r['name'] != owner]
+          repos.sort(key=lambda r:r['pushed_at'], reverse=True)
+          def clean(s):
+              return str(s or '—').replace('&','&amp;').replace('<','&lt;').replace('>','&gt;').replace('|','&#124;').replace('[','&#91;').replace(']','&#93;').replace('\\','&#92;').replace('\n',' ').replace('\r',' ')
+          rows = ['| Repository | Language | Stars |', '|:---|:---|---:|']
+          for r in repos:
+              rows.append(f"| [{clean(r['name'])}]({r['html_url']}) | {clean(r['language'])} | {r['stargazers_count']} |")
+          if not repos:
+              rows.append('| No public projects yet | — | — |')
+          p = Path('README.md')
+          old = p.read_text(encoding='utf-8')
+          new, count = re.subn(r'(?<=<!-- PUBLIC-PROJECTS:START -->).*?(?=<!-- PUBLIC-PROJECTS:END -->)', lambda _: '\n'+'\n'.join(rows)+'\n', old, flags=re.S)
+          if count != 1:
+              raise RuntimeError('Expected exactly one projects section')
+          p.write_text(new, encoding='utf-8')
+          PY
+      - name: Commit only when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public project overview"
+            git push
+          fi
