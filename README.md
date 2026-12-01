@@ -54,17 +54,17 @@ I enjoy building software that combines technology, data and real-world applicat
 | Project | Description | Status |
 |:---|:---|:---|
 | **Tendeceees** | Financial analytics and market intelligence application. | In development |
-| **[UNO JavaFX](https://github.com/yebio-projects/UNO-JAVAFX)** | Java-based game application using JavaFX and object-oriented programming. | Repository available |
+| **[UNO JavaFX](https://github.com/sayprojects/UNO-JAVAFX)** | Java-based game application using JavaFX and object-oriented programming. | Repository available |
 
 ## Public repositories
 
 <!-- PUBLIC-PROJECTS:START -->
 | Repository | Language |
 |:---|:---|
-| [UNO-JAVAFX](https://github.com/yebio-projects/UNO-JAVAFX) | Java |
+| [UNO-JAVAFX](https://github.com/sayprojects/UNO-JAVAFX) | Java |
 <!-- PUBLIC-PROJECTS:END -->
 
-[Browse all public repositories](https://github.com/yebio-projects?tab=repositories&type=public)
+[Browse all public repositories](https://github.com/sayprojects?tab=repositories&type=public)
 
 ---
 
@@ -107,11 +107,11 @@ I enjoy building software that combines technology, data and real-world applicat
 
 <div align="center">
 
-<img width="85%" src="https://streak-stats.demolab.com/?user=yebio-projects&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
+<img width="85%" src="https://streak-stats.demolab.com/?user=sayprojects&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
 
 <br>
 
-<a href="https://github.com/yebio-projects#js-contribution-activity">View contribution activity</a>
+<a href="https://github.com/sayprojects#js-contribution-activity">View contribution activity</a>
 
 </div>
 
