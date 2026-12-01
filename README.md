@@ -39,6 +39,16 @@ I enjoy building software that combines technology, data and real-world applicat
 | **Tendeceees** | Financial analytics and market intelligence application. | In development |
 | **[UNO JavaFX](https://github.com/yebio-projects/UNO-JAVAFX)** | Java-based game application using JavaFX and object-oriented programming. | Repository available |
 
+## Public repositories
+
+<!-- PUBLIC-PROJECTS:START -->
+| Repository | Language |
+|:---|:---|
+| [UNO-JAVAFX](https://github.com/yebio-projects/UNO-JAVAFX) | Java |
+<!-- PUBLIC-PROJECTS:END -->
+
+[Browse all public repositories](https://github.com/yebio-projects?tab=repositories&type=public)
+
 ---
 
 ## Technical skills
@@ -96,11 +106,9 @@ I enjoy building software that combines technology, data and real-world applicat
 
 ## GitHub activity
 
+[View contribution activity on GitHub](https://github.com/yebio-projects#js-contribution-activity)
+
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yebio-projects&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yebio-projects&layout=compact&theme=transparent&hide_border=true&title_color=2563eb" alt="Most used languages" />
 
 <br>
 
@@ -117,8 +125,6 @@ I enjoy building software that combines technology, data and real-world applicat
 Open to internships, research opportunities and collaborative software projects.
 
 **AI · Machine Learning · Software Engineering**
-
-<img src="https://komarev.com/ghpvc/?username=yebio-projects&style=flat-square&color=2563eb&label=Profile+views" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=100&section=footer" />
 
