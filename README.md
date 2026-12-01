@@ -59,9 +59,10 @@ I enjoy building software that combines technology, data and real-world applicat
 ## Public repositories
 
 <!-- PUBLIC-PROJECTS:START -->
-| Repository | Language |
-|:---|:---|
-| [UNO-JAVAFX](https://github.com/sayprojects/UNO-JAVAFX) | Java |
+| Repository | Language | Stars |
+|:---|:---|---:|
+| [STP](https://github.com/sayprojects/STP) | Kotlin | 0 |
+| [UNO-JAVAFX](https://github.com/sayprojects/UNO-JAVAFX) | Java | 0 |
 <!-- PUBLIC-PROJECTS:END -->
 
 [Browse all public repositories](https://github.com/sayprojects?tab=repositories&type=public)
