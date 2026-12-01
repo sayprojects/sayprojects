@@ -20,7 +20,7 @@ jobs:
           python3 - <<'PY'
           import json, os, urllib.request, re
           from pathlib import Path
-          owner = 'yebio-projects'
+          owner = os.environ['GITHUB_REPOSITORY_OWNER']
           repos = []
           page = 1
           while True:
@@ -32,7 +32,7 @@ jobs:
               if len(batch) < 100:
                   break
               page += 1
-          repos = [r for r in repos if r['owner']['login'] == owner and r['visibility'] == 'public' and not r['private'] and not r['fork'] and r['name'] != owner]
+          repos = [r for r in repos if r['owner']['login'] == owner and r['visibility'] == 'public' and not r['private'] and not r['fork'] and str(r['id']) != os.environ['GITHUB_REPOSITORY_ID'] and r['name'] != owner]
           repos.sort(key=lambda r:r['pushed_at'], reverse=True)
           def clean(s):
               return str(s or '—').replace('&','&amp;').replace('<','&lt;').replace('>','&gt;').replace('|','&#124;').replace('[','&#91;').replace(']','&#93;').replace('\\','&#92;').replace('\n',' ').replace('\r',' ')
