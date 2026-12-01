@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=200&section=header&text=Samuel%20Yebio&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=62&descSize=17" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=200&section=header&text=Samuel%20Y.&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=62&descSize=17" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1800&color=2563EB&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+Software" alt="Areas of interest" />
 
