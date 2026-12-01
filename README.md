@@ -1,18 +1,125 @@
-# 💫 About Me:
-🎓 Computer Science student at the University of Kassel, Germany.<br><br>🔭 I’m currently working on AI-powered applications, financial analytics tools, and personal software projects.<br><br>👯 I’m looking to collaborate on Machine Learning, Data Science, and innovative open-source projects.<br><br>🤝 I’m looking for international internship opportunities in AI and Software Engineering starting in May 2027.<br><br>🌱 I’m currently learning Deep Learning, Graph Neural Networks, Pattern Recognition, and Information Retrieval.<br><br>💬 Ask me about Python, Java, Artificial Intelligence, and Software Development.<br><br>⚡ Fun fact: I enjoy combining technology, finance, and entrepreneurship to solve real-world problems.
 
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/samuel-yebio/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samuyebio@gmail.com) 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=200&section=header&text=Samuel%20Yebio&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=62&descSize=17" />
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username= yebio-projects&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user= yebio-projects&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username= yebio-projects&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1500&color=2563EB&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+Software;Open+to+International+Internships" alt="Typing SVG" />
+</a>
+
+<br>
+
+<a href="https://www.linkedin.com/in/samuel-yebio/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:samuyebio@gmail.com">
+  <img src="https://img.shields.io/badge/Email-24292e?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Open_to_Internships-May_2027-238636?style=for-the-badge" />
+
+</div>
+
+## About me
+
+I'm a Computer Science student at the University of Kassel, Germany, with a strong interest in Artificial Intelligence, Machine Learning and Software Engineering.
+
+I enjoy building software that combines technology, data and real-world applications.
+
+- Currently developing AI-powered applications and financial analytics tools.
+- Exploring Deep Learning, Graph Neural Networks, Pattern Recognition and Information Retrieval.
+- Interested in intelligent systems, software architecture and data-driven applications.
+- Seeking a 12-week international internship starting in May 2027.
 
 ---
-[![](https://komarev.com/ghpvc/?username= yebio-projects&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured projects
+
+| Project | Description | Status |
+|:---|:---|:---|
+| **Tendeceees** | Financial analytics and market intelligence application. | In development |
+| **[UNO JavaFX](https://github.com/yebio-projects/UNO-JAVAFX)** | Java-based game application using JavaFX and object-oriented programming. | Repository available |
+
+---
+
+## Technical skills
+
+### Programming languages
+
+![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css3&logoColor=white)
+
+### Artificial Intelligence & Data Science
+
+![PyTorch](https://img.shields.io/badge/PyTorch-24292e?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-24292e?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-24292e?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-24292e?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-24292e?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-24292e?style=flat-square&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-24292e?style=flat-square)
+
+### Software & Web Development
+
+![React](https://img.shields.io/badge/React-2563EB?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-2563EB?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-2563EB?style=flat-square&logo=fastapi&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-2563EB?style=flat-square&logo=openjdk&logoColor=white)
+
+### Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292e?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-24292e?style=flat-square&logo=mysql&logoColor=white)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-24292e?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292e?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-24292e?style=flat-square&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-24292e?style=flat-square&logo=figma&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-24292e?style=flat-square&logo=latex&logoColor=white)
+![Windows Terminal](https://img.shields.io/badge/Terminal-24292e?style=flat-square&logo=windowsterminal&logoColor=white)
+
+---
+
+## Current focus
+
+| Area | Topics |
+|:---|:---|
+| Machine Learning | Pattern Recognition, Classification |
+| Deep Learning | Neural Networks, Transformers, GNNs |
+| Data Science | Statistical Analysis, Financial Data |
+| Information Retrieval | Search Systems, Ranking Algorithms |
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yebio-projects&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yebio-projects&layout=compact&theme=transparent&hide_border=true&title_color=2563eb" alt="Most used languages" />
+
+<br>
+
+<img width="90%" src="https://streak-stats.demolab.com/?user=yebio-projects&theme=transparent&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's connect
+
+Open to internships, research opportunities and collaborative software projects.
+
+**AI · Machine Learning · Software Engineering**
+
+<img src="https://komarev.com/ghpvc/?username=yebio-projects&style=flat-square&color=2563eb&label=Profile+views" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=100&section=footer" />
+
+</div>
