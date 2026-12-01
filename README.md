@@ -7,13 +7,13 @@
 
 <br>
 
-<a href="https://portfolio-hub-6rb.pages.dev/go/portfolio"><img height="28" src="https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://portfolio-hub-6rb.pages.dev/go/portfolio"><img width="144" height="42" src="./assets/buttons/portfolio.svg" alt="Portfolio"/></a>
 &nbsp;
-<a href="https://portfolio-hub-6rb.pages.dev/go/linkedin"><img height="28" src="https://img.shields.io/badge/LinkedIn-24292f?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://portfolio-hub-6rb.pages.dev/go/linkedin"><img width="144" height="42" src="./assets/buttons/linkedin.svg" alt="LinkedIn"/></a>
 &nbsp;
-<a href="https://portfolio-hub-6rb.pages.dev/go/email"><img height="28" src="https://img.shields.io/badge/Contact-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://portfolio-hub-6rb.pages.dev/go/email"><img width="144" height="42" src="./assets/buttons/contact.svg" alt="Contact"/></a>
 
-<br><br>
+<br>
 
 **Open to international internships · May 2027**
 
@@ -72,42 +72,23 @@ I enjoy building software that combines technology, data and real-world applicat
 
 ### Programming languages
 
-![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=flat-square&logo=css3&logoColor=white)
+`Python` · `Java` · `HTML5` · `CSS3`
 
 ### Artificial Intelligence & Data Science
 
-![PyTorch](https://img.shields.io/badge/PyTorch-24292e?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-24292e?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-24292e?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-24292e?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-24292e?style=flat-square&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-24292e?style=flat-square&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-24292e?style=flat-square)
+`PyTorch` · `TensorFlow` · `scikit-learn` · `NumPy` · `Pandas` · `SciPy` · `Matplotlib`
 
 ### Software & Web Development
 
-![React](https://img.shields.io/badge/React-2563EB?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-2563EB?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-2563EB?style=flat-square&logo=fastapi&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JavaFX-2563EB?style=flat-square&logo=openjdk&logoColor=white)
+`React` · `Node.js` · `FastAPI` · `JavaFX`
 
 ### Databases
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292e?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-24292e?style=flat-square&logo=mysql&logoColor=white)
+`PostgreSQL` · `MySQL`
 
 ### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-24292e?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292e?style=flat-square&logo=github&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-24292e?style=flat-square&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-24292e?style=flat-square&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-24292e?style=flat-square&logo=figma&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-24292e?style=flat-square&logo=latex&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Terminal-24292e?style=flat-square&logo=windowsterminal&logoColor=white)
+`Git` · `GitHub` · `Cloudflare` · `Vercel` · `Figma` · `LaTeX` · `Windows Terminal`
 
 ---
 
