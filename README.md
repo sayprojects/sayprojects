@@ -28,8 +28,8 @@ Contact links use aggregate click counts.
 <a href="https://portfolio-hub-6rb.pages.dev/privacy.html">Privacy</a>
 · Direct links:
 <a href="https://portfolio-hub-6rb.pages.dev/">Portfolio</a> /
-<a href="https://www.linkedin.com/in/samuel-yebio/">LinkedIn</a> /
-<a href="mailto:samuyebio@gmail.com">Email</a>
+<a href="https://portfolio-hub-6rb.pages.dev/go/linkedin?count=0">LinkedIn</a> /
+<a href="https://portfolio-hub-6rb.pages.dev/contact.html">Email</a>
 </sub>
 
 </div>
