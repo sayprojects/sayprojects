@@ -9,7 +9,7 @@
 
 <br>
 
-<a href="https://portfolio-hub-6rb.pages.dev/">
+<a href="https://portfolio-hub-6rb.pages.dev/?source=github-profile">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20website-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Visit portfolio website" />
 </a>
 <a href="https://www.linkedin.com/in/samuel-yebio/">
