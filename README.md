@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=200&section=header&text=Samuel%20Y.&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=62&descSize=17" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1800&color=2563EB&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+Software" alt="Areas of interest" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1800&color=2563EB&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Java+%7C+Kotlin+%7C+Python+%7C+SQL;Computer+Vision+%26+Semantic+Search" alt="Areas of interest" />
 
 <br>
 
@@ -14,8 +14,6 @@
 <a href="https://portfolio-hub-6rb.pages.dev/go/email"><img width="144" height="42" src="./assets/buttons/contact.svg" alt="Contact"/></a>
 
 <br>
-
-**Open to international internships · May 2027**
 
 <sub>
 University of Kassel · Germany
@@ -36,25 +34,13 @@ Contact links use aggregate click counts.
 
 ---
 
-## About me
-
-I'm a Computer Science student at the University of Kassel, Germany, with a strong interest in Artificial Intelligence, Machine Learning and Software Engineering.
-
-I enjoy building software that combines technology, data and real-world applications.
-
-- Currently developing AI-powered applications and financial analytics tools.
-- Exploring Deep Learning, Graph Neural Networks, Pattern Recognition and Information Retrieval.
-- Interested in intelligent systems, software architecture and data-driven applications.
-- Seeking a 12-week international internship starting in May 2027.
-
----
-
 ## Featured projects
 
-| Project | Description | Status |
-|:---|:---|:---|
-| **Tendeceees** | Financial analytics and market intelligence application. | In development |
-| **[UNO JavaFX](https://github.com/sayprojects/UNO-JAVAFX)** | Java-based game application using JavaFX and object-oriented programming. | Repository available |
+| Project | Description |
+|:---|:---|
+| **AI-Powered Semantic Search Engine** | Local semantic search for images and documents using PyTorch, SBERT, ChromaDB, FastAPI and Streamlit. |
+| **[UNO JavaFX](https://github.com/sayprojects/UNO-JAVAFX)** | Java/JavaFX desktop game with MVC architecture, autonomous opponents, JSON scoreboard and automated tests. |
+| **[Verkehrsinfarkt](https://github.com/sayprojects/STP)** | Kotlin traffic simulation with camera-based recognition of physical road elements. |
 
 ## Public repositories
 
@@ -73,34 +59,19 @@ I enjoy building software that combines technology, data and real-world applicat
 
 ### Programming languages
 
-`Python` · `Java` · `HTML5` · `CSS3`
+`Java` · `Kotlin` · `Python` · `SQL`
 
-### Artificial Intelligence & Data Science
+### Artificial intelligence & data analysis
 
-`PyTorch` · `TensorFlow` · `scikit-learn` · `NumPy` · `Pandas` · `SciPy` · `Matplotlib`
+`PyTorch (Computer Vision)` · `NumPy` · `Pandas`
 
-### Software & Web Development
+### Development tools
 
-`React` · `Node.js` · `FastAPI` · `JavaFX`
+`Git` · `Jupyter Notebooks`
 
-### Databases
+### Technologies used in projects
 
-`PostgreSQL` · `MySQL`
-
-### Tools & Platforms
-
-`Git` · `GitHub` · `Cloudflare` · `Vercel` · `Figma` · `LaTeX` · `Windows Terminal`
-
----
-
-## Current focus
-
-| Area | Topics |
-|:---|:---|
-| Machine Learning | Pattern Recognition, Classification |
-| Deep Learning | Neural Networks, Transformers, GNNs |
-| Data Science | Statistical Analysis, Financial Data |
-| Information Retrieval | Search Systems, Ranking Algorithms |
+`JavaFX` · `Jackson` · `SBERT` · `ChromaDB` · `FaceNet` · `FastAPI` · `Streamlit`
 
 ---
 
@@ -121,8 +92,6 @@ I enjoy building software that combines technology, data and real-world applicat
 <div align="center">
 
 ### Let's connect
-
-Open to internships, research opportunities and collaborative software projects.
 
 **AI · Machine Learning · Software Engineering**
 
